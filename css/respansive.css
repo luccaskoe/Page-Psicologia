@@ -1,0 +1,317 @@
+/* RESPONSIVIDADE DO HERO */
+
+/* TABLET / NOTEBOOK PEQUENO */
+@media (max-width: 1000px) {
+
+    .hero {
+        min-height: auto;
+        padding: 30px 24px 70px;
+    }
+
+    .hero__inner {
+        grid-template-columns: minmax(0, 0.9fr) minmax(300px, 1fr);
+        gap: 40px;
+        padding: 50px 0;
+    }
+
+    .hero__content {
+        max-width: 100%;
+    }
+
+    .hero__title {
+        font-size: clamp(2.8rem, 5.5vw, 4rem);
+        line-height: 1.02;
+    }
+
+    .hero__description {
+        max-width: 520px;
+    }
+
+    .hero__visual {
+        min-height: 480px;
+    }
+
+    .hero__photo-wrapper {
+        width: min(330px, 75%);
+    }
+
+    .hero__image-decoration {
+        width: min(370px, 82%);
+    }
+
+}
+
+/* TABLET / MOBILE */
+@media (max-width: 780px) {
+
+    .hero {
+        min-height: auto;
+        padding: 20px 20px 70px;
+    }
+
+    .hero__inner {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 55px;
+        padding: 35px 0 60px;
+    }
+
+    /* CONTEÚDO */
+    .hero__content {
+        order: 1;
+        width: 100%;
+        max-width: 650px;
+        margin: 0 auto;
+        text-align: center;
+    }
+
+    .hero__eyebrow {
+        justify-content: center;
+        margin-bottom: 18px;
+    }
+
+    .hero__title {
+        width: 100%;
+        max-width: 620px;
+        margin-left: auto;
+        margin-right: auto;
+        font-size: clamp(2.5rem, 8vw, 3.7rem);
+        line-height: 1.02;
+    }
+
+    .hero__description {
+        width: 100%;
+        max-width: 570px;
+        margin-left: auto;
+        margin-right: auto;
+        font-size: 0.95rem;
+        line-height: 1.7;
+    }
+
+    .hero__highlights {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .hero__actions {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .hero__location {
+        justify-content: center;
+    }
+
+    /* IMAGEM */
+    .hero__visual {
+        order: 2;
+        width: 100%;
+        min-height: 420px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .hero__photo-wrapper {
+        width: min(330px, 70vw);
+    }
+
+    .hero__image-decoration {
+        width: min(370px, 78vw);
+    }
+
+    /*
+       Esconde o indicador de scroll.
+       No celular ele ocupa espaço
+       sem acrescentar muita utilidade.
+    */
+
+    .hero__scroll {
+        display: none;
+    }
+}
+
+/* CELULAR */
+@media (max-width: 520px) {
+
+    .hero {
+        padding: 20px 16px 55px;
+        margin-top: 50px;
+        display: flex;
+        flex-direction: column-reverse;
+    }
+
+    .hero__inner {
+        gap: 42px;
+        padding-top: 28px;
+        padding-bottom: 35px;
+    }
+
+    /* CONTEÚDO */
+    .hero__content {
+        max-width: 100%;
+    }
+
+    .hero__eyebrow {
+        font-size: 0.65rem;
+        letter-spacing: 0.18em;
+        margin-bottom: 16px;
+    }
+
+    .hero__title {
+        font-size: clamp(2.35rem, 12vw, 3.25rem);
+        line-height: 0.98;
+        max-width: 360px;
+    }
+
+    .hero__description {
+        max-width: 340px;
+        font-size: 0.88rem;
+        line-height: 1.65;
+    }
+
+    /* DESTAQUES */
+    .hero__highlights {
+        gap: 12px 18px;
+    }
+
+    /* BOTÕES */
+    .hero__actions {
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+    }
+
+    .hero__actions .btn {
+        width: 100%;
+    }
+
+    /* LOCALIZAÇÃO */
+    .hero__location {
+        justify-content: center;
+        text-align: center;
+    }
+
+    /* ÁREA DA FOTO */
+    .hero__visual {
+        width: 100%;
+        min-height: 360px;
+    }
+
+    .hero__photo-wrapper {
+        width: min(280px, 72vw);
+
+        border-width: 5px;
+        border-radius: 22px;
+    }
+
+    .hero__image-decoration {
+        width: min(315px, 82vw);
+    }
+
+    /* CARDS FLUTUANTES  */
+    .hero__floating-card {
+        padding: 9px 11px;
+        gap: 8px;
+
+        border-radius: 12px;
+    }
+
+    .hero__floating-icon {
+        width: 29px;
+        height: 29px;
+
+        font-size: 0.8rem;
+    }
+
+    .hero__floating-card strong {
+        font-size: 0.64rem;
+    }
+
+    .hero__floating-card span {
+        font-size: 0.55rem;
+    }
+
+    .hero__floating-card--top {
+        top: 8%;
+        right: 0;
+    }
+
+    .hero__floating-card--bottom {
+        bottom: 7%;
+        left: 0;
+    }
+}
+
+/* SOBRE */
+
+@media (max-width: 1000px) {
+
+    .about__inner {
+        grid-template-columns: 1fr;
+        gap: 60px;
+    }
+
+    .about__visual {
+        width: 100%;
+    }
+
+    .about__image-wrapper {
+        width: min(480px, calc(100% - 40px));
+    }
+
+    .about__content {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 760px) {
+
+    .about__inner {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+
+    .about__visual {
+        order: 1;
+    }
+
+    .about__content {
+        order: 2;
+        max-width: 620px;
+        margin: 0 auto;
+    }
+
+    .about__image-wrapper {
+        width: min(430px, 90vw);
+    }
+
+    .about__image-card {
+        left: 15px;
+        bottom: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .about__image-wrapper {
+        width: calc(100% - 24px);
+    }
+
+    .about__image-wrapper::before {
+        inset: 12px -10px -10px 12px;
+        border-radius: 16px;
+    }
+
+}
+
+/* CTA - FINAL */
+@media (max-width: 760px) {
+
+    .cta-final .btn--primary {
+        display: block;
+        margin: 0 auto;
+        font-size: 12px;
+    }
+}
